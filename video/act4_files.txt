@@ -1,3 +1,7 @@
 file 'act4_scene1_warehouse.mp4'
 file 'act4_scene2_leader.mp4'
 file 'act4_scene3_finale.mp4'
+file 'act4_scene4_celebration.mp4'
+file 'act4_scene5_aerial.mp4'
+file 'act4_scene6_shipping.mp4'
+file 'act4_scene7_future.mp4'

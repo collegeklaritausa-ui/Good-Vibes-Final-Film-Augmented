@@ -1,3 +1,8 @@
 file 'act2_scene1_discovery.mp4'
 file 'act2_scene2_eyes.mp4'
 file 'act2_scene3_platform.mp4'
+file 'act2_scene4_garage.mp4'
+file 'act2_scene5_phone.mp4'
+file 'act2_scene6_floating.mp4'
+file 'act2_scene7_sunrise.mp4'
+file 'act2_scene8_research.mp4'

@@ -1,3 +1,8 @@
 file 'act1_scene1_mirror.mp4'
 file 'act1_scene2_despair.mp4'
 file 'act1_scene3_rain.mp4'
+file 'act1_scene4_warehouse_empty.mp4'
+file 'act1_scene5_bills.mp4'
+file 'act1_scene6_window.mp4'
+file 'act1_scene7_clock.mp4'
+file 'act1_scene8_streets.mp4'

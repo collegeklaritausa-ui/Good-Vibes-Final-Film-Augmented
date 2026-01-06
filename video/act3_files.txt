@@ -1,3 +1,8 @@
 file 'act3_scene1_golive.mp4'
 file 'act3_scene2_auction.mp4'
 file 'act3_scene3_global.mp4'
+file 'act3_scene4_bidders.mp4'
+file 'act3_scene5_counter.mp4'
+file 'act3_scene6_worldmap.mp4'
+file 'act3_scene7_gavel.mp4'
+file 'act3_scene8_setup.mp4'
